@@ -1,0 +1,5 @@
+# ninja log v7
+14	236	8003428995607962	CMakeFiles/ProgramLab6.dir/main.cpp.obj	a564ba3415f364e0
+236	299	8003428997838391	ProgramLab6.exe	5807ae6864d815e6
+5	250	8003428813815572	CMakeFiles/ProgramLab6.dir/Matrix.cpp.obj	666c3380b8000d7b
+19	274	8003423925684257	CMakeFiles/ProgramLab6.dir/SquareMatrix.cpp.obj	f2b1cf3e691856ba

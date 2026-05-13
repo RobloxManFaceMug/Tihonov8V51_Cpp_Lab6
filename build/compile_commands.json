@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/ProgramLab6/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\ProgramLab6.dir\\main.cpp.obj -c C:\\ProgramLab6\\main.cpp",
+  "file": "C:/ProgramLab6/main.cpp",
+  "output": "C:/ProgramLab6/build/CMakeFiles/ProgramLab6.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab6/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\ProgramLab6.dir\\Matrix.cpp.obj -c C:\\ProgramLab6\\Matrix.cpp",
+  "file": "C:/ProgramLab6/Matrix.cpp",
+  "output": "C:/ProgramLab6/build/CMakeFiles/ProgramLab6.dir/Matrix.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab6/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\ProgramLab6.dir\\SquareMatrix.cpp.obj -c C:\\ProgramLab6\\SquareMatrix.cpp",
+  "file": "C:/ProgramLab6/SquareMatrix.cpp",
+  "output": "C:/ProgramLab6/build/CMakeFiles/ProgramLab6.dir/SquareMatrix.cpp.obj"
+}
+]
